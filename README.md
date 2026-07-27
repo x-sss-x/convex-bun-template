@@ -1,4 +1,4 @@
-# instello-testmng
+# Convex Bun Template
 
 To install dependencies:
 
@@ -8,8 +8,8 @@ bun install
 
 To run:
 
-```bash
-bun run index.ts
-```
+CLI will ask you to setup convex project if you don't have one.
 
-This project was created using `bun init` in bun v1.3.14. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+```bash
+bun run dev
+```

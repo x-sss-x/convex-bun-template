@@ -1,0 +1,11 @@
+import { defineSchema, defineTable } from "convex/server";
+import { v } from "convex/values";
+
+export default defineSchema({
+  todo: defineTable({
+    name: v.string(),
+    isCompleted: v.boolean(),
+    createdAt: v.number(),
+    updatedAt: v.optional(v.number()),
+  }),
+});
